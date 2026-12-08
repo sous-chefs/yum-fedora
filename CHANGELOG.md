@@ -2,6 +2,13 @@
 
 This file is used to list changes made in each version of the yum-fedora cookbook.
 
+## [4.0.2](https://github.com/sous-chefs/yum-fedora/compare/v4.0.1...v4.0.2) (2026-12-08)
+
+
+### Bug Fixes
+
+* **ci:** grant PR title validation access ([a4dcfc0](https://github.com/sous-chefs/yum-fedora/commit/a4dcfc08f4e72a99bed2b2209c7e144e52cf7542))
+
 ## [4.0.1](https://github.com/sous-chefs/yum-fedora/compare/v4.0.0...v4.0.1) (2026-08-16)
 
 
